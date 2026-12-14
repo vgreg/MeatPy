@@ -196,7 +196,7 @@ print(f"Time: {dt}")
 
 IEX DEEP historical data can be obtained from:
 
-- [IEX Cloud](https://iexcloud.io/) - Historical DEEP data
+- IEX Cloud (retired August 31, 2024) — for keyless CC BY 4.0 market hours, exchange holidays, and macro release reference datasets (non-PCAP), see [TradingLookup](https://tradinglookup.com/data/)
 - [IEX Exchange](https://exchange.iex.io/products/market-data/) - Direct exchange data
 
 Sample data files are typically named like:
